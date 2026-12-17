@@ -1,0 +1,9 @@
+<input #input type="file" accept=".csv" (change)="handleFiles(input.files)" />
+
+<div style="width: 100vw; height: 90vh">
+  <igx-grid [locale]="'ja-JP'" [data]="data()">
+    @for (column of columns; track column.field) {
+      <igx-column [field]="column.field" [dataType]="column.dataType" [editable]="true"></igx-column>
+    }
+  </igx-grid>
+</div>
