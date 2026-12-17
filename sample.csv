@@ -1,0 +1,4 @@
+string	number	date	boolean
+aaa	1	2019/8/1	true
+bbb	2	2019/8/2	false
+ccc	3	2019/8/3	true
